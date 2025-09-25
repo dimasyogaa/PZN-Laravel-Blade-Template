@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use Illuminate\Http\Request;
 
 /*
 |--------------------------------------------------------------------------
@@ -29,5 +30,11 @@ Route::get('/world', function () {
     return view('_03_Menampilkan_View.hello.world', [
         "name" => "Yoga"
     ]);
+});
+
+
+// _05_ HTML Encoding
+Route::get('/html-encoding', function (Request $request) {
+    return view('_05_HTML_Encoding.html-encoding', ["name" => $request->input("name")]);
 });
 
