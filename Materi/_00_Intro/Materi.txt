@@ -1,0 +1,5 @@
+
+Slide : https://docs.google.com/presentation/d/1eu6df-Ki6fNJirN5Odnx692TglcLkOQCNERII7PBwN8/edit?usp=sharing
+
+
+Source Code : https://github.com/ProgrammerZamanNow/belajar-laravel-blade-template
