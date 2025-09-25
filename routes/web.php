@@ -16,3 +16,18 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', function () {
     return view('welcome');
 });
+
+
+// _03_ Menampilkan View
+Route::get('/hello', function () {
+    return view('_03_Menampilkan_View.hello', [
+        "name" => "Yoga"
+    ]);
+});
+
+Route::get('/world', function () {
+    return view('_03_Menampilkan_View.hello.world', [
+        "name" => "Yoga"
+    ]);
+});
+
