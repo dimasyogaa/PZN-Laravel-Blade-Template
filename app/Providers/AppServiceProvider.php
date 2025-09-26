@@ -3,6 +3,7 @@
 namespace App\Providers;
 
 use App\Services\_25_\SayHello;
+use Illuminate\Support\Facades\Blade;
 use Illuminate\Support\ServiceProvider;
 
 class AppServiceProvider extends ServiceProvider
@@ -28,6 +29,9 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot()
     {
-        //
+        // _27_ Extending Blade Template
+        Blade::directive("hello", function ($expression){
+            return "<?php echo 'Hello ' . $expression; ?>";
+        });
     }
 }
