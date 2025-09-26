@@ -2,6 +2,7 @@
 
 namespace App\Providers;
 
+use App\Services\_25_\SayHello;
 use Illuminate\Support\ServiceProvider;
 
 class AppServiceProvider extends ServiceProvider
@@ -13,7 +14,11 @@ class AppServiceProvider extends ServiceProvider
      */
     public function register()
     {
-        //
+
+        // _25_ Service Injection
+        $this->app->singleton(SayHello::class, function(){
+            return new SayHello();
+        });
     }
 
     /**
