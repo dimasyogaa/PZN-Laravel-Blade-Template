@@ -1,0 +1,7 @@
+optimize compile
+php artisan view:cache
+
+hasil compile: storage/framework/views
+
+hapus compile
+php artisan view:clear
